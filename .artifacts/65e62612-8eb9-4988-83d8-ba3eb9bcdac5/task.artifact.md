@@ -1,0 +1,8 @@
+- [x] Update `MainActivity.java` to use V2 embedding
+- [x] Update `AndroidManifest.xml` for V2 embedding
+- [x] Upgrade Gradle and AGP (Initial attempt to 7.5/7.2.0)
+- [x] Upgrade Gradle to 8.7 and AGP to 8.2.0 (for Java 21 support)
+    - [x] Update `gradle-wrapper.properties` to 8.7
+    - [x] Update project-level `build.gradle` to 8.2.0
+    - [x] Update app-level `build.gradle` (namespace, compileOptions)
+- [ ] Verify build
